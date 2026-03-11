@@ -39,7 +39,7 @@
 		<dependency>
 			<groupId>com.vaadin</groupId>
 			<artifactId>vaadin</artifactId>
-			<version>14.0.3</version>
+			<version>14.14.1</version>
 		</dependency>
 
 	</dependencies>
